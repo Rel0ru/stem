@@ -38,11 +38,9 @@ a stranger cloning the repo.
     works." If it ever needs touching, ask Reed how it's configured before
     assuming — don't reconstruct it from the systemd unit alone if that unit
     isn't in this repo.
-- The box's `~/stem` checkout tracks `main` on GitHub (`reloru/stem`). Started
-  private, Reed made it public partway through this session (to sidestep a
-  GitHub-auth problem on the box, not for any reason tied to the app itself)
-  — check its current visibility before assuming either way if that ever
-  matters. Deploys are `git pull` + `sudo systemctl restart
+- The box's `~/stem` checkout tracks `main` on GitHub (`Rel0ru/stem`; the
+  repo was transferred there from `reloru/stem`, and the box's `origin` was
+  repointed to match). It is public, and Reed wants it that way. Deploys are `git pull` + `sudo systemctl restart
   stem`, done by Reed, by hand, each time. There is no CI and no auto-deploy
   — if you push a fix, Reed still has to pull and restart it himself, and
   won't necessarily do that the moment you merge. Don't assume a merged fix
